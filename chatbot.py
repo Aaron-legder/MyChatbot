@@ -1,53 +1,43 @@
-import random
-from datetime import datetime
+print("Hello!Welcome to chatbot. How can I assist you today?")
+name = input("Please enter your name: ")
 
-print("=" * 35)
-print("       PYTHON CHATBOT 🤖")
-print("=" * 35)
+print("nice to meet you,"+name+"!")
+print("i am chatbot. I can help you with various tasks and answer your questions.")
 
-print("Chatbot: Hello! I'm your chatbot.")
-print("Chatbot: What's your name?")
+age = input("Please enter your age: ")
 
-name = input("You: ")
-
-print(f"Chatbot: Nice to meet you, {name}!")
-print("Chatbot: You can talk to me.")
-print("Chatbot: Type 'bye' to exit.")
-
-responses = {
-    "hello": ["Hello!", "Hey there!", "Hi! How are you?"],
-    "how are you": [
-        "I'm doing great!",
-        "I'm functioning perfectly!",
-        "I'm ready to chat!"
-    ],
-    "what is your name": [
-        "I'm PythonBot!",
-        "You can call me PythonBot."
-    ],
-    "what can you do": [
-        "I can chat with you and answer simple questions."
-    ],
-    "who created you": [
-        "You created me using Python!"
-    ]
-}
+print("Wow! You are "+age+" years old. That's great!")
+print("lets start what can i do for you today")
 
 while True:
-    user_message = input(f"{name}: ").strip().lower()
 
-    if user_message == "bye":
-        print(f"Chatbot: Goodbye, {name}! See you next time! 👋")
+ message = input("you: ")
+ message = message.lower().strip()
+
+ if message =="hello" or message  =="hi":
+        print("Chatbot :how are you ,how are you doing today?")
+
+ elif message == "how are you ,how are you doing today?":
+        print("Chatbot :i am doing great! thanks for asking.")
+
+ elif message == "i am happy" or message =="i happy today" or message =="Happy":
+        print("chatbot :i am glad you are doing well. keep up the good vibes 🤟")
+
+ elif message == "sad" or message == "i am feeling sad today" or message == "i am feeling kinda sad":
+        print("chatbot : i am sorry to hear that ,if you are ready we can talk about what's making you sad or whenever you are ready ")
+
+ elif message == "angry" or message == "today i feel quite angry" or message =="today  has not been a good day ":
+        print("Chatbot : let's take sometime to breath and relax , take three deep breathes then we can talk whenever you are ready")
+
+ elif  message == "excited" or message == "This day has been  good day to me" or message =="The best day ever😎":
+        print("Chatbot : That great news! i'm happy for you would you like to talk about what made your day exiting")
+
+ elif message == " Thank you ":
+        print("Your very much welcome😊, is there anything you would like me to do for you")
+
+ elif message =="bye":
+        print("chatbot: Goodbye🖐️   "+name+"!Have a great day.")
         break
 
-    elif user_message == "time":
-        current_time = datetime.now().strftime("%H:%M:%S")
-        print(f"Chatbot: The current time is {current_time}.")
-
-    elif user_message in responses:
-        print("Chatbot:", random.choice(responses[user_message]))
-
-    else:
-        print("Chatbot: I'm not sure how to answer that yet.")
-        print("Chatbot: I'm still learning!")
-
+ else :
+        print ("let's get right to business!")
